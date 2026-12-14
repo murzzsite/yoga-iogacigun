@@ -1,15 +1,32 @@
 {
   "site": "https://iogacigun.ru",
-  "updated": "2026-12-13",
-  "awaiting": [],
-  "scheduled": [
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "dyhanie-v-yoge-kak-dyshat-glubzhe",
+      "path": "articles/dyhanie-v-yoge-kak-dyshat-glubzhe.md",
+      "title": "Дыхание в йоге: как научиться дышать глубже и спокойнее",
+      "description": "Почему дыхание становится поверхностным, какие мягкие дыхательные упражнения подходят начинающим, когда остановиться и что даёт занятие с тренером.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://iogacigun.ru/blog/preview/a22f903da7f3/dyhanie-v-yoge-kak-dyshat-glubzhe/"
+    },
+    {
+      "slug": "korotkie-kompleksy-yogi-doma-kogda-net-vremeni",
+      "path": "articles/korotkie-kompleksy-yogi-doma-kogda-net-vremeni.md",
+      "title": "Йога на 10-20 минут дома: как выбрать короткий комплекс под свой день",
+      "description": "Как заниматься йогой, когда нет времени: короткие комплексы по задаче, простое расписание на неделю, правила безопасности и роль тренера.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://iogacigun.ru/blog/preview/3b97f6eb35c6/korotkie-kompleksy-yogi-doma-kogda-net-vremeni/"
+    }
+  ],
+  "scheduled": [],
+  "published": [
     {
       "slug": "yoga-pri-boli-v-spine-onlajn",
       "title": "Йога при боли в спине: с чего начать и можно ли заниматься онлайн",
+      "url": "https://iogacigun.ru/blog/yoga-pri-boli-v-spine-onlajn/",
       "date": "2026-12-14"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "yoga-pri-boli-v-poyasnice-uprazhneniya",
       "title": "Йога при боли в пояснице: упражнения для начинающих и правила безопасности",
