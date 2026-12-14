@@ -1,33 +1,24 @@
 {
   "site": "https://iogacigun.ru",
   "updated": "2026-12-14",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "dyhanie-v-yoge-kak-dyshat-glubzhe",
-      "path": "articles/dyhanie-v-yoge-kak-dyshat-glubzhe.md",
       "title": "Дыхание в йоге: как научиться дышать глубже и спокойнее",
-      "description": "Почему дыхание становится поверхностным, какие мягкие дыхательные упражнения подходят начинающим, когда остановиться и что даёт занятие с тренером.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://iogacigun.ru/blog/preview/a22f903da7f3/dyhanie-v-yoge-kak-dyshat-glubzhe/"
+      "date": "2026-12-21"
     },
     {
       "slug": "kak-podgotovitsya-k-zanyatiyu-yogoy-po-zoom",
-      "path": "articles/kak-podgotovitsya-k-zanyatiyu-yogoy-po-zoom.md",
       "title": "Как подготовиться к занятию йогой по Zoom дома",
-      "description": "Что подготовить дома перед онлайн-занятием йогой: место, коврик, камера, одежда, самочувствие и вопросы тренеру.",
-      "reading_time": "3 мин чтения",
-      "preview_url": "https://iogacigun.ru/blog/preview/2ac5beb074dd/kak-podgotovitsya-k-zanyatiyu-yogoy-po-zoom/"
+      "date": "2026-12-28"
     },
     {
       "slug": "korotkie-kompleksy-yogi-doma-kogda-net-vremeni",
-      "path": "articles/korotkie-kompleksy-yogi-doma-kogda-net-vremeni.md",
       "title": "Йога на 10-20 минут дома: как выбрать короткий комплекс под свой день",
-      "description": "Как заниматься йогой, когда нет времени: короткие комплексы по задаче, простое расписание на неделю, правила безопасности и роль тренера.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://iogacigun.ru/blog/preview/3b97f6eb35c6/korotkie-kompleksy-yogi-doma-kogda-net-vremeni/"
+      "date": "2027-01-04"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "yoga-pri-boli-v-spine-onlajn",
